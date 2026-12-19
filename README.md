@@ -100,4 +100,3 @@ Use `<Diagram>` when you want a `<figure>` wrapper with an optional single capti
 * If two decks both contain `assets/arch.svg`, pass the deck-qualified path (`<slug>/assets/arch.svg`) so the registry resolves the right file.
 * In `src/main.tsx`, keep component declarations (`Slide`, `Split`, `Callout`, `Code`) **above** `const mdxComponents = { ... }` to prevent Temporal Dead Zone (`ReferenceError: Cannot access '...' before initialization`) crashes in the bundled single-file output.
 
-Once that's in `README.md`, you're all set on Slide 3 and asset docs—the next small cleanup items left from the PDF review were the duplicate legend percentages on Slide 5 (`55% (55%)`) and the vertical spacing on Slide 1 whenever you want to tackle them.
