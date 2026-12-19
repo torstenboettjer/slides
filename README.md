@@ -65,11 +65,11 @@ Labeled code block.
 fn reconcile(desired: &Graph, actual: &Graph) -> Vec<Action> {
   desired.diff(actual)
 }
-```
 </Code>
 ```
 
 #### `<Chart>`
+
 Data-driven bar or pie charts defined in `src/components/Chart.tsx`.
 
 ---
