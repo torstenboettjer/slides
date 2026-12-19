@@ -1,0 +1,48 @@
+# Dependencies & package managers
+node_modules/
+.pnpm-store/
+.pnp/
+.pnp.*
+
+# Build & export outputs
+dist/
+out/
+*.pdf
+
+# Vite / bundler caches & logs
+.vite/
+.cache/
+*.tsbuildinfo
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor & OS metadata
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Local tooling / scratch
+.direnv/
+result
+result-*
+coverage/
+playwright-report/
+test-results/
+

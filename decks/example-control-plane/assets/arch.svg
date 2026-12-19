@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320">
+  <rect width="800" height="320" rx="12" fill="#111720" stroke="#2b3848" />
+  <rect x="48" y="84" width="200" height="152" rx="8" fill="#17202c" stroke="#38bdf8" />
+  <text x="148" y="150" fill="#eef2f6" font-family="sans-serif" font-size="18" text-anchor="middle">Declarative</text>
+  <text x="148" y="178" fill="#a8b4c4" font-family="sans-serif" font-size="14" text-anchor="middle">Requirements</text>
+  <line x1="248" y1="160" x2="300" y2="160" stroke="#38bdf8" stroke-width="2" />
+  <rect x="300" y="64" width="200" height="192" rx="8" fill="#17202c" stroke="#2dd4bf" />
+  <text x="400" y="140" fill="#eef2f6" font-family="sans-serif" font-size="18" text-anchor="middle">Graph Engine</text>
+  <text x="400" y="168" fill="#a8b4c4" font-family="sans-serif" font-size="14" text-anchor="middle">Stateless Diff</text>
+  <text x="400" y="196" fill="#2dd4bf" font-family="sans-serif" font-size="13" text-anchor="middle">In-Memory</text>
+  <line x1="500" y1="160" x2="552" y2="160" stroke="#2dd4bf" stroke-width="2" />
+  <rect x="552" y="84" width="200" height="152" rx="8" fill="#17202c" stroke="#f59e0b" />
+  <text x="652" y="150" fill="#eef2f6" font-family="sans-serif" font-size="18" text-anchor="middle">Targets</text>
+  <text x="652" y="178" fill="#a8b4c4" font-family="sans-serif" font-size="14" text-anchor="middle">KVM / Cloud / SaaS</text>
+</svg>

@@ -1,0 +1,83 @@
+<Slide title="Title Slide" layout="center" notes="Welcome and set context.">
+
+# Sovereign Control Planes
+
+Declarative infrastructure without state-file sprawl
+
+</Slide>
+
+<Slide title="Control Plane vs. Orchestrator" notes="Highlight continuous reconciliation.">
+
+<Split ratio="60/40">
+
+- **Orchestrators** fire imperative scripts
+- **Controllers** continuously reconcile state
+- **Graphs** capture live dependencies
+
+<Callout title="Key Shift" tone="accent">
+
+Move from *how to deploy* to *what must be true*.
+
+</Callout>
+
+</Split>
+
+</Slide>
+
+<Slide title="Target Architecture">
+
+<Diagram alt="Stateless gateway with in-memory graph">
+  <svg viewBox="0 0 800 220" width="800" height="220" xmlns="http://www.w3.org/2000/svg">
+    <rect x="40" y="60" width="220" height="96" rx="8" fill="#1e293b" stroke="#38bdf8" />
+    <text x="150" y="115" text-anchor="middle" fill="#e2e8f0" font-size="16">Stateless Gateway</text>
+    <line x1="260" y1="108" x2="380" y2="108" stroke="#94a3b8" stroke-width="2" />
+    <rect x="380" y="60" width="260" height="96" rx="8" fill="#1e293b" stroke="#34d399" />
+    <text x="510" y="115" text-anchor="middle" fill="#e2e8f0" font-size="16">In-Memory Graph</text>
+  </svg>
+</Diagram>
+
+</Slide>
+
+<Slide title="Policy Check">
+
+<Code lang="rust" title="reconcile.rs">
+
+```rust
+fn reconcile(desired: &Graph, actual: &Graph) -> Vec<Action> {
+    desired.diff(actual)
+}
+```
+
+</Code>
+
+</Slide>
+
+<Slide title="Workload & Runtime Mix">
+
+<Split ratio="50/50">
+
+<Chart
+  type="bar"
+  title="Provisioning Time"
+  unit="m"
+  data={[
+    { label: "Tickets", value: 420 },
+    { label: "Manual IaC", value: 95 },
+    { label: "Graph Engine", value: 12 }
+  ]}
+/>
+
+<Chart
+  type="pie"
+  title="Target Footprint"
+  unit="%"
+  data={[
+    { label: "KVM / Incus", value: 55 },
+    { label: "Sovereign Cloud", value: 30 },
+    { label: "Legacy", value: 15 }
+  ]}
+/>
+
+</Split>
+
+</Slide>
