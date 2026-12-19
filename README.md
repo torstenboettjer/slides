@@ -1,5 +1,11 @@
 # Creating browser based presentations with mdx
 
+*MDX* lets you write standard Markdown for prose, headings, lists, and tables while embedding React components directly inside your slides. In this repository, `deck.mdx` is compiled with Vite and React 19 into a self-contained single-file bundle (`dist/<slug>/index.html`) via `vite-plugin-singlefile`, which both browser previews and headless PDF exports consume.
+
+A few conventions keep decks portable across both targets:
+* **No per-file imports:** Components are injected globally through `MDXProvider` in `src/main.tsx`, so keep `deck.mdx` free of `import`/`export` statements.
+* **Asset resolution over raw paths:** Relative image paths are intercepted by `DeckImage` and resolved through `src/deck-assets.ts` so SVGs and rasters stay inlined in the single-file output.
+* **Deterministic layout:** Slide structure (`<Slide>`, `<Split>`, `<Callout>`) and charts (`<Chart>`) stay declarative so print/PDF pagination matches the live deck.
 
 ## Authoring Decks (`deck.mdx`)
 
