@@ -1,4 +1,5 @@
-Yes—documenting the `deck.mdx` syntax and asset workflow in `README.md` saves you from hitting the same path/TDZ snags when you spin up future decks. Here is a concise, drop-in section you can add to your `README.md`:
+# Creating browser based presentations with mdx
+
 
 ```markdown
 ## Authoring Decks (`deck.mdx`)
